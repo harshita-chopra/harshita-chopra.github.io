@@ -162,16 +162,16 @@
             My research focuses on <b>planning</b> and <b>simulation capabilities of LLM</b> in interactive multi-turn tasks.
             I'm co-advised by Prof. <a href="https://www.cs.washington.edu/people/faculty/natasha-jaques/"  target="_blank" rel="noopener noreferrer">Natasha Jaques</a>
             and Prof. <a href="https://www.cs.washington.edu/people/faculty/shah-chirag/"  target="_blank" rel="noopener noreferrer">Chirag Shah</a>. 
-            I'm also a Visiting Researcher at <b>Meta</b>, FAIR (Fundamental AI Research).
+            I also work at <b>Meta</b> as a Visiting Researcher on the FAIR (Fundamental AI Research) team.
           </p>
           <p>
             Before joining UW, I worked at <a href="https://research.adobe.com/"  target="_blank" rel="noopener noreferrer">Adobe Research</a>, 
-            where I focused on challenges in <b>user modeling</b> arising from heterogeneous and partially observed user behaviors.
-            My projects involved working with <b>deep learning, actor-critic algorithms</b> (RL), <b>constrained optimization</b> and <b>natural langugage processing</b> (NLP). 
+            solving challenges in <b>user modeling</b> and developing models for heterogeneous and partially observed user behaviors.
+            My projects involved <b>deep learning, actor-critic algorithms</b> (RL), <b>constrained optimization</b> and <b>natural langugage processing</b> (NLP). 
             I collaborated with <a href="https://research.adobe.com/person/atanu-sinha/"  target="_blank" rel="noopener noreferrer">Atanu Sinha</a>, 
             <a href="https://research.adobe.com/person/sunav-choudhary/"  target="_blank" rel="noopener noreferrer">Sunav Choudhary</a> 
             and multiple AI researchers, PMs and engineers at Adobe. 
-            I also led work on LLM training & inference for modeling users' browsing behavior and preferences.
+            I also led work on LLM training & inference for modeling users' browsing patterns and preferences.
           </p>
           <p>
             During my undergraduate studies, I started doing research at the intersection of AI and Healthcare with Prof. <a href="https://www.iiitd.ac.in/tavpritesh"  target="_blank" rel="noopener noreferrer">Tavpritesh Sethi</a> at <b>IIIT Delhi</b>. 
@@ -197,7 +197,7 @@
                 <th scope="row">Oct, 2026</th>
                 <td>
                   Presenting <i class="fab fa-github"></i> <a href="https://github.com/harshita-chopra/persona-policies" target="_blank" rel="noopener noreferrer"><code>PPol</code></a> at <b>COLM 2026</b> Social Sim Workshop in San Francisco.
-                  <br>Simulating users? You can now <b style="font-family: monospace; font-size: 0.9em; background-color: #f1f1f1; padding: 2px 5px; border-radius: 3px;">pip install ppol</b> and connect your benchmark!
+                  <br>Simulating users? Just <b style="font-family: monospace; font-size: 0.9em; background-color: #f1f1f1; padding: 2px 5px; border-radius: 3px;">pip install ppol</b> and connect your benchmark!
                 </td>
               </tr>
               
@@ -312,6 +312,26 @@
         <div class="publications">
           <h2 id="pubid">Publications</h2>
           <ol class="bibliography">
+
+            <!-- Paper n -->
+            <li>
+              <div class="row">
+                  <div class="col-sm-2 abbr"><abbr class="badge">ICLR 2027</abbr></div>
+                  <div id="paper1" class="col-sm-10">
+                      <div class="title">Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents</div>
+                      <div class="author"><strong>H Chopra*</strong>, K Ghate*, A Caliskan, T Kohno, C Shah, N Jaques.</div>
+                      <div class="periodical"><em>The Fifteenth International Conference on Learning Representations. ICLR 2027.</em></div>
+                      <div class="links">
+                          <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+                          <a href="https://arxiv.org/pdf/2605.12894" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">PDF</a>
+                      </div>
+                      <div class="abstract hidden">
+                          <p>Large Language Model (LLM) agents are increasingly deployed in settings where they interact with diverse users, including those who are unclear, impatient, or reluctant to share information. However, collecting real interaction data at scale remains expensive. The field has turned to LLM-based <em>user simulators</em> as stand-ins, but these simulators inherit the behavior of their underlying models: cooperative and homogeneous. As a result, agents that appear strong in simulation often fail in real human interactions. To narrow this gap, we introduce Persona Policies (PPol), a plug-and-play control layer that induces realistic behavioral variation in user simulators while preserving original task goals. Rather than hand-crafting personas, we employ an evolutionary coding agent to discover persona generation programs optimized for human-likeness and behavioral coverage over real user conversations. The evolved program generates diverse, human-like personas for any task in the domain. Across 4 benchmarks—including τ²-bench Retail and Airline, ColBench, and WildChat—evolved PPol yield 28–72% absolute gains in fitness score over the baseline simulator. In blinded evaluations, annotators judged PPol users as 'human' 80.4% of the time, nearly 2x more than the baseline simulators. Training agents with PPol also improves real-world performance: our user study with live human-agent interactions showed that fine-tuning with our method boosted task success by +23% over default baselines. PPol thus offers a novel approach to strengthen simulator-based evaluation and training without changing underlying tasks.
+                          </p>
+                      </div>
+                  </div>
+              </div>
+            </li>
 
             <!-- Paper n -->
             <li>
